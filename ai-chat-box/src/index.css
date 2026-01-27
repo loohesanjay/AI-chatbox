@@ -1,0 +1,137 @@
+/* BODY */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #121212;
+  margin: 0;
+  padding: 0;
+  color: #ffffff;
+}
+
+/* CHAT CONTAINER */
+.chat-container {
+  width: 400px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  font-size: 16px;
+}
+
+/* CHAT BOX */
+.chat-box {
+  height: 300px;
+  border: 1px solid #333;
+  padding: 10px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #00bfff #2a2a2a;
+}
+
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background-color: #00bfff;
+  border-radius: 3px;
+}
+
+/* USER MESSAGE */
+.user {
+  text-align: right;
+  background-color: #005f99;
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 20px 20px 0 20px;
+  margin: 5px 0;
+  max-width: 70%;
+  color: #ffffff;
+}
+
+/* AI MESSAGE */
+.ai {
+  text-align: left;
+  background-color: #2a8f5b;
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 20px 20px 20px 0;
+  margin: 5px 0;
+  max-width: 70%;
+  color: #ffffff;
+}
+
+/* AI TYPING ANIMATION */
+.ai.typing {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.ai.typing::after {
+  content: "...";
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 20%, 50%, 80%, 100% { opacity: 1; }
+  10%, 30%, 60%, 90% { opacity: 0; }
+}
+
+/* INPUT AREA */
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #555;
+  background-color: #2a2a2a;
+  color: #ffffff;
+  outline: none;
+}
+
+input::placeholder {
+  color: #aaaaaa;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #00bfff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #009acd;
+  transform: scale(1.05);
+}
+
+/* FLOATING BOT ICON */
+.bot-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 50px;
+  cursor: pointer;
+  background: #00bfff;
+  color: white;
+  padding: 12px;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.bot-icon:hover {
+  transform: scale(1.1);
+  background-color: #009acd;
+}
